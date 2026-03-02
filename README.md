@@ -1,37 +1,4 @@
-Skip to content
-fayiz77
-Customer-segmentation-using-Clustering-algorithm
-Repository navigation
-Code
-Issues
-Pull requests
-Actions
-Projects
-Wiki
-Security
-Insights
-Settings
-Owner avatar
-Customer-segmentation-using-Clustering-algorithm
-Public
-fayiz77/Customer-segmentation-using-Clustering-algorithm
-Go to file
-t
-Name		
-fayiz77
-fayiz77
-Add customer segmentation pipeline with K-Means
-60a9221
- · 
-last week
-README.md
-Update README.md
-last week
-code
-Add customer segmentation pipeline with K-Means
-last week
-Repository files navigation
-README
+
 Customer-segmentation-using-Clustering-algorithm
 Customer Segmentation using Clustering Algorithms
 📌 Project Overview
